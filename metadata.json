@@ -1,0 +1,5 @@
+{
+  "name": "A股板块指数资金热力图",
+  "description": "A visual tracking tool for A-share sector indices, monitoring capital inflow/outflow and index values with AI-powered market analysis.",
+  "requestFramePermissions": []
+}
